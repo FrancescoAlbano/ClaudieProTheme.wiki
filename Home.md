@@ -3,10 +3,10 @@
 <h2>Theme’s features</h2>
 <ul>
 <li>100% Responsive Design, meaning your website will be perfectly optimized for every browser, device, and screen size</li>
-<li>Various blog layouts</li>
+<li>Various blog layouts:</li>
 <ul>
 <li>1 column</li>
-<li>2 or 3 columns grid layout<li/>
+<li>2 or 3 columns grid layout</li>
 <li>Full width layout</li>
 <li>Left or Right sidebar</li>
 </ul>
