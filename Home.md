@@ -1,4 +1,4 @@
-![Theme preview](http://www.albanodesign.it/wp-content/uploads/2016/03/preview.jpg)
+![Theme preview](http://www.albanodesign.it/claudiepro/wp-content/uploads/2016/11/preview-claudie-pro.png)
 
 Claudie Pro is a brand new premium WordPress theme built on the rock-solid Genesis framework! It is a very modern theme following the design trends set by the top bloggers.
 
